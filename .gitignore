@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+
+# Environment variables (TOKENなど)
+.env
+
+# OS系
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*

@@ -1,0 +1,20 @@
+{
+  "name": "pvp-tournament-bot",
+  "version": "1.0.0",
+  "description": "Minecraft PvP tournament setting Discord Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@discordjs/builders": "^1.13.1",
+    "@discordjs/rest": "^2.6.0",
+    "discord-api-types": "^0.38.36",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
